@@ -18,7 +18,7 @@
     <div class="container">
       <header>
         <nav>
-          <img src="inmg/logo.png" alt="" width="40" class="me-2">
+          <img src="img/logo.png" alt="" width="40" class="me-2">
         </nav>
       </header>
       <a class="navbar-brand" href="#">SMKN 4 Tasikmalaya</a>
@@ -30,9 +30,6 @@
           <li class="nav-item">
             <a class="nav-link" href="index.php">Beranda</a>
           </li>
-          <li class="nav-item">
-            <a class="nav-link" href="jurusan.php">jurusan</a>
-          </li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
               Profil
@@ -42,10 +39,15 @@
               <li><a class="dropdown-item" href="sejarah.php">Sejarah</a></li>
               <li><a class="dropdown-item" href="visi&misi.php">Visi & Misi</a></li>
               <li><a class="dropdown-item" href="kepalasekolah.php">Kepala Sekolah</a></li>
-              <li><a class="dropdown-item" href="ekstrakulikuler.php">ekstrakulikuler</a></li>
             </ul>
           </li>
 
+          </li>
+           <li class="nav-item">
+            <a class="nav-link" href="ekstrakulikuler.php">ekstrakulikuler</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="jurusan.php">jurusan</a>
           <li class="nav-item">
             <a class="nav-link" href="galeri.php">Galeri</a>
           </li>

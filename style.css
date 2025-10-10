@@ -7,34 +7,6 @@
     color: wheat;
 }
 
-.Lingkaran{
-display: inline-block;
-border-radius: 50%;
-width: 150px;
-margin: auto;
-height: 150px;
-color: white;
-background-color: brown;
-}
-
-.Lingkaran i {
-    position: relative;
-    top: 30px;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  text-align: center;
-}
-
-.card {
-  border: 1px solid #ddd;
-  padding: 20px;
-  border-radius: 15px;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-}
 
 .sambutan-box {
   background: #ffffff;       /* warna kotak */
@@ -45,6 +17,7 @@ background-color: brown;
   margin: 30px auto;         /* posisi tengah + jarak atas bawah */
 }
 
+/* merapihkan kotak jurusan */
 .jurusan {
   text-align: center;
   margin: 40px auto;
@@ -52,95 +25,12 @@ background-color: brown;
   font-family: sans-serif;
 }
 
-.jurusan h2 {
-  margin-bottom: 30px;
-  color: #0a74da;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 25px;
-}
-
-.card {
-  background: #ffffff;
-  padding: 20px;
-  border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-  transition: 0.3s;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
-}
-
+/* memperkecil gambar */
 .card img {
   max-width: 80px;
   margin-bottom: 15px;
 }
-
-.card h3 {
-  margin: 5px 0;
-}
-
-.card p {
-  font-size: 14px;
-  color: #555;
-}
-
-
-
-  .identitas{
-  margin-bottom: 30px;
-  color: #0e0f0f;
-  }
-
-   table {
-      border-collapse: collapse;
-      width: 70%;
-      margin: 20px auto;
-      font-family: Arial, sans-serif;
-      font-size: 16px;
-    }
-
-    td {
-      padding: 8px 12px;
-      vertical-align: top;
-    }
-
-    td:first-child {
-      width: 200px;
-      font-weight: bold;
-    }
-    
-    tr:nth-child(even) {
-      background: #f7f4f4;
-    }
-
-     .teacher-card {
-      border: none;
-      text-align: center;
-    }
-    .teacher-card img {
-      width: 100%;
-      border-radius: 10px;
-    }
-    .teacher-card .card-body {
-      padding: 10px;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      text-align: center;
-      background: #f9f9f9;
-      margin: 0;
-      padding: 20px;
-    }
-    h2 {
-      margin-bottom: 20px;
-    }
+    /* merapihkan barisan galeri */
     .gallery {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -148,6 +38,8 @@ background-color: brown;
       max-width: 900px;
       margin: auto;
     }
+
+    /* rapihkan galeri biar ga berantakan */
     .gallery img {
       width: 100%;
       height: 180px;
@@ -156,135 +48,8 @@ background-color: brown;
       box-shadow: 0 2px 8px rgba(0,0,0,0.2);
       transition: transform 0.3s;
     }
-    .gallery img:hover {
-      transform: scale(1.05);
-    }
-
-
-
-       body {
-      font-family: Arial, sans-serif;
-      background: #f9f9f9;
-      padding: 20px;
-    }
-    h1 {
-      text-align: center;
-      margin-bottom: 20px;
-    }
-
-    .wrapper {
-      position: relative;
-      max-width: 1000px;
-      margin: auto;
-    }
-
-    /* container scroll horizontal */
-    .scroll-container {
-      display: flex;
-      gap: 15px;
-      overflow-x: auto;
-      scroll-behavior: smooth;
-      padding: 10px;
-    }
-    .scroll-container::-webkit-scrollbar {
-      display: none;
-    }
-
-    .card {
-      flex: 0 0 auto;
-      width: 220px;
-      background: #fff;
-      border-radius: 10px;
-      overflow: hidden;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-      text-align: center;
-    }
-
-    .card img {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-    }
-
-    .info {
-      padding: 10px;
-    }
-    .info h3 {
-      font-size: 16px;
-      margin: 5px 0;
-    }
-    .info p {
-      font-size: 14px;
-      color: #666;
-    }
-
-    /* tombol panah */
-    .btn-scroll {
-      position: absolute;
-      top: 40%;
-      transform: translateY(-50%);
-      background: rgba(0,0,0,0.6);
-      color: #fff;
-      border: none;
-      border-radius: 50%;
-      width: 40px;
-      height: 40px;
-      cursor: pointer;
-      font-size: 20px;
-    }
-    .btn-left { left: -10px; }
-    .btn-right { right: -10px; }
-
-    .card img {
-      width: 100%;
-      max-height: 150px;
-      object-fit: contain; /* menjaga proporsi gambar */
-      margin-bottom: 10px;
-    }
-
-  .berita-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
-  padding: 20px;
-}
-
-.berita-item {
-  border: 1px solid #ccc;
-  border-radius: 10px;
-  padding: 15px;
-  background-color: #fff;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-  text-align: center;
-}
-
-.berita-item img {
-  width: 100%;
-  max-height: 150px;
-  object-fit: cover;
-  border-radius: 5px;
-}
-
-.berita-item h3 {
-  font-size: 18px;
-  margin: 10px 0;
-}
-
-.berita-item p {
-  color: #777;
-  font-size: 14px;
-  margin-bottom: 10px;
-}
-
-.berita-item a {
-  color: #007bff;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.berita-item a:hover {
-  text-decoration: underline;
-}
+    
+    
 
 /* Container untuk semua berita */
 .berita-container {
@@ -309,10 +74,6 @@ background-color: brown;
   transition: transform 0.2s ease;
 }
 
-.berita-box:hover {
-  transform: translateY(-5px);
-}
-
 /* Gambar berita */
 .berita-box img {
   width: 100%;
@@ -327,59 +88,27 @@ background-color: brown;
   color: #222;
 }
 
-.berita-box .tanggal {
-  font-size: 14px;
-  color: #888;
-  margin: 0 16px 8px 16px;
-}
-
-.berita-box a {
-  margin: 0 16px 16px 16px;
-  text-decoration: none;
-  color: #007bff;
-  font-weight: bold;
-}
-
-.berita-box a:hover {
-  text-decoration: underline;
-}
-body {
-      font-family: Arial, sans-serif;
-      background-color: #fff;
-      margin: 0;
-      padding: 0;
-    }
-
-    
-
-    h2 {
-      color: #1877f2;
-      font-size: 28px;
-      margin-bottom: 20px;
-    }
-
-    .card-container {
-      display: flex;
-      flex-wrap: wrap; /* Agar responsif di layar kecil */
-      gap: 20px; /* Jarak antar card */
-    }
-
-    .card {
-      background-color: #fff;
-      border: 1px solid #ddd;
-      border-radius: 10px;
-      padding: 20px;
-      width: 250px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-      flex-shrink: 0;
-    }
-
+/* isi ekstrakulikuler*/
     .card h3 {
       font-size: 20px;
       margin-bottom: 10px;
     }
 
-    .card p {
-      font-size: 14px;
-      color: #444;
-    }
+
+
+
+
+
+
+
+    
+  
+   
+  
+
+    
+   
+    
+
+ 
+

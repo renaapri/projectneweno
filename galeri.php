@@ -11,12 +11,12 @@ $hariGuru = [
 
 // Array Galeri Pelepasan Kelas XII
 $pelepasan = [
-  'https://lh3.googleusercontent.com/pw/AP1GczP9Ee1Xf8hHoYfWXxzttlE5w83ZvqiZ6Kzm4HPvX1Tg2tRpdIrS7DKb80CvHGwstafOpTEI_ukfsBxg8FcdcnTVrmJCy11rIKJAYPrMYOpPE_Wayoe4YwldFaeuIEeEAzT057qUx8cOswsk07pPVg4-=w1630-h917-s-no-gm?authuser=0',
-  'https://lh3.googleusercontent.com/pw/AP1GczMy7uQ891lmtfSl7YPpvIEf70nYBvqj1tbQuAIZfFxyqmnfSSvGaVxImKolDSTWmZ00uHcMutMrifrpsQcQOGlTfi2j9T70316po-wj-vFVUuYXjYCbgNxiu4Y2lef-ilHamJbKzGaLn8sWq4V-TY1x=w1630-h917-s-no-gm?authuser=0',
-  'https://lh3.googleusercontent.com/pw/AP1GczOUOu1cKeMurnxoDIep588I67fw_Zx11YW5gpQQ4EBnr20oPx1rSpq9te4nM7Hx_9AP_TSXivKW3QfC0oqa7kMImVSH32OFOdf4Ql8VYNylulIXPbKDC2Je1zJ9qHPkeateMQZL_j8IqbuXxaTf-p8d=w1630-h917-s-no-gm?authuser=0',
-  'https://lh3.googleusercontent.com/pw/AP1GczNAV_vSjKQyybUk6fP5z7muddemcoGLBfu-kC526rNNMippeK0hGZrJ1HJYGxyp2WlJt0rfEwrT81jks2wA-ym0KbC-A1vNSpNtfYLlIj-bqOBfrcSxO3svhz0FxI1Mg_E6pNmkKtlth3_7CCSsMcsR=w1630-h917-s-no-gm?authuser=0',
-  'https://lh3.googleusercontent.com/pw/AP1GczNiwP9rL70Ry7dfgsCUrPT_l8EVkVAMj4IOCAOyQnJXoC6XMDKfrnmyfzlaLBbr4U7-Bb4i6Lbj2aGMe1ocvPcBeV5mXfa7X0Da_ERBs0kUWRHlmORGdTsrvLIE_pb8n2gaJdMfqoB4Qgb0sPH9n9MH=w1620-h917-s-no-gm?authuser=0',
-  'https://lh3.googleusercontent.com/pw/AP1GczNGsTZjn0eOw-dXkDteLQwwqPcHFObsiyD6Gf08GearTvSmWXSJOxMACArbTmzE3QHUhd9LsB8A6yJHw1svfPaASTWCB2L3Lm0JXFySUaJANFsVJKLttZ2VrzXDoJIDngQgtU_Yxt6hrUG8CBeUmaQ2=w1620-h917-s-no-gm?authuser=0'
+  'img/per1.JPG',
+  'img/per2.JPG',
+  'img/per3.JPG',
+  'img/per4.JPG',
+  'img/per5.JPG',
+  'img/per6.JPG',
 ];
 
 // Array Galeri Pangandaran
@@ -56,7 +56,9 @@ $pangandaran = [
       </button>
       <div class="collapse navbar-collapse text-right" id="navbarText">
         <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="jurusan.php">Jurusan</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.php">Beranda</a>
+          </li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Profil</a>
             <ul class="dropdown-menu">
@@ -64,11 +66,17 @@ $pangandaran = [
               <li><a class="dropdown-item" href="sejarah.php">Sejarah</a></li>
               <li><a class="dropdown-item" href="visi&misi.php">Visi & Misi</a></li>
               <li><a class="dropdown-item" href="kepalasekolah.php">Kepala Sekolah</a></li>
-              <li><a class="dropdown-item" href="ekstrakulikuler.php">Ekstrakurikuler</a></li>
+
             </ul>
           </li>
-          <li class="nav-item"><a class="nav-link" href="index.php">Beranda</a></li>
-          <li class="nav-item"><a class="nav-link" href="galeri.php">Galeri</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="ekstrakulikuler.php">ekstrakulikuler</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="jurusan.php">jurusan</a>
+          <li class="nav-item">
+            <a class="nav-link" href="galeri.php">Galeri</a>
+          </li>
         </ul>
       </div>
     </div>

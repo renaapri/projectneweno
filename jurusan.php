@@ -31,7 +31,7 @@
       <div class="collapse navbar-collapse text-right" id="navbarText">
         <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link" href="jurusan.php">jurusan</a>
+            <a class="nav-link" href="index.php">Beranda</a>
           </li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -42,13 +42,14 @@
               <li><a class="dropdown-item" href="sejarah.php">Sejarah</a></li>
               <li><a class="dropdown-item" href="visi&misi.php">Visi & Misi</a></li>
               <li><a class="dropdown-item" href="kepalasekolah.php">Kepala Sekolah</a></li>
-              <li><a class="dropdown-item" href="ekstrakulikuler.php">ekstrakulikuler</a></li>
             </ul>
           </li>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="index.php">Beranda</a>
+            <a class="nav-link" href="ekstrakulikuler.php">ekstrakulikuler</a>
           </li>
+          <li class="nav-item">
+            <a class="nav-link" href="jurusan.php">jurusan</a>
           <li class="nav-item">
             <a class="nav-link" href="galeri.php">Galeri</a>
           </li>
